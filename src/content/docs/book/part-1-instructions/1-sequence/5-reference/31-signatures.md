@@ -37,7 +37,7 @@ int main()
 }
 ```
 
-Let's look at [Fill Circle](https://splashkit.io/api/graphics/#fill-circle). It has the following signature:
+Let's look at [Fill Circle](https://splashkit.programmers.guide/api/graphics/#fill-circle). It has the following signature:
 
 ```c++
 void fill_circle(color clr, double x, double y, double radius);
@@ -63,7 +63,7 @@ int main()
 In the next pages we will list the different procedures that you will need to use to complete the activities in this chapter.
 
 :::tip[Functions?]
-[Functions](/book/part-1-instructions/2-data/5-reference/30-function) are similar to procedures, and will be covered in the next chapter. For now, there are some functions that you will need to use. One is the [Open Window](https://splashkit.io/api/windows/#open-window) function, which has the following signature:
+[Functions](/book/part-1-instructions/2-data/5-reference/30-function) are similar to procedures, and will be covered in the next chapter. For now, there are some functions that you will need to use. One is the [Open Window](https://splashkit.programmers.guide/api/windows/#open-window) function, which has the following signature:
 
 ```c++
 window open_window(string caption, int width, int height);

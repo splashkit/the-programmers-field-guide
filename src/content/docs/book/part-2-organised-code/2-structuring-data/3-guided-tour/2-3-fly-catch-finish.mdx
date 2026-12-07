@@ -35,7 +35,7 @@ Compared to the last part, this will be surprisingly straightforward:
     | **Return** | A `boolean` |
     </div>
 
-    For this, we can use the SplashKit function [`Circles Intersect`](https://splashkit.io/api/geometry/#circles-intersect-functions).
+    For this, we can use the SplashKit function [`Circles Intersect`](https://splashkit.programmers.guide/api/geometry/#circles-intersect-functions).
 
     <Accordion>
     <AccordionItem header="Entities Collide">
@@ -134,15 +134,15 @@ _License: Public Domain_
 First, let's get our entities using bitmaps :)
 <Steps>
 1. Inside `entity`, remove the color field, and add a new `bitmap bmp` field - `bitmap` is a type from SplashKit which can store an image. _(You can also leave the color field if you want.)_
-2. Now inside `new_fly` and `new_spider`, replace the colour with a call to [`Load Bitmap`](https://splashkit.io/api/graphics/#load-bitmap). For example `load_bitmap("fly", "fly.png")`
+2. Now inside `new_fly` and `new_spider`, replace the colour with a call to [`Load Bitmap`](https://splashkit.programmers.guide/api/graphics/#load-bitmap). For example `load_bitmap("fly", "fly.png")`
 
     This way, whenever a fly or spider is created, you're loading the relevant bitmap, and storing it inside the entity!
     :::tip
     SplashKit won't re-load bitmaps that have the same "name" - for instance if you load your fly bitmap under the name "fly" once, it will cache that, and re-use it later. So don't worry that we're calling load_bitmap over and over again :)
     :::
-3. As you may have guessed, the last thing is to adjust `draw_entity` to draw the bitmap instead of the circle. You can use [`Draw Bitmap`](https://splashkit.io/api/graphics/#draw-bitmap) for this.
+3. As you may have guessed, the last thing is to adjust `draw_entity` to draw the bitmap instead of the circle. You can use [`Draw Bitmap`](https://splashkit.programmers.guide/api/graphics/#draw-bitmap) for this.
     :::note
-    SplashKit draws circles starting from the center, but bitmaps starting from the top-left. You'll need to calculate the position to draw the bitmap at, by subtracting half the width and height of the bitmap. You can use [`Bitmap Width`](https://splashkit.io/api/graphics/#bitmap-width) and [`Bitmap Height`](https://splashkit.io/api/graphics/#bitmap-height) to help.
+    SplashKit draws circles starting from the center, but bitmaps starting from the top-left. You'll need to calculate the position to draw the bitmap at, by subtracting half the width and height of the bitmap. You can use [`Bitmap Width`](https://splashkit.programmers.guide/api/graphics/#bitmap-width) and [`Bitmap Height`](https://splashkit.programmers.guide/api/graphics/#bitmap-height) to help.
     :::
 </Steps>
 

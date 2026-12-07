@@ -44,7 +44,7 @@ Our goal is that, after finishing this book, you will have all the skills and un
 
 This journey should be fun. While reading and writing text from the terminal can demonstrate all the programming features, it can be a bit boring. Creating visual and interactive programs will help you **see** that your programs are working as you expected.
 
-To help you achieve this, we created the [SplashKit](https://splashkit.io) library. This library is designed to support your journey as you learn to program. It does not take any control away from you but empowers you to make interactive, multimedia programs. It is also designed to utilise common programming features and patterns, enabling you to focus on the fundamentals.
+To help you achieve this, we created the [SplashKit](https://splashkit.programmers.guide) library. This library is designed to support your journey as you learn to program. It does not take any control away from you but empowers you to make interactive, multimedia programs. It is also designed to utilise common programming features and patterns, enabling you to focus on the fundamentals.
 
 #### Why Games?
 

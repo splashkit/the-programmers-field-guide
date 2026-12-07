@@ -43,7 +43,7 @@ This function is a bit complicated, so let's build it step by step - as usual, t
 1.  Start by writing a `Find Product` that asks the user for a string, then returns -1.
 2.  Now, let's present a list of options to the user that _contain_ that string. This logic will be similar to the logic in `list_products` - we'll loop over each product, and print it alongside its index + 1 (so the user sees 1-based numbers).
 
-    This time however, we will check whether each product's name contains the string, and print it _only_ if it does. You can use SplashKit's [`contains`](https://splashkit.io/api/utilities/#contains) for this check.
+    This time however, we will check whether each product's name contains the string, and print it _only_ if it does. You can use SplashKit's [`contains`](https://splashkit.programmers.guide/api/utilities/#contains) for this check.
 
     :::note[Doesn't this mean that the output will skip indexes?]
     Yes! We are looping through each product, and choosing whether to print it or not. This means that we may end up with numbering such as:

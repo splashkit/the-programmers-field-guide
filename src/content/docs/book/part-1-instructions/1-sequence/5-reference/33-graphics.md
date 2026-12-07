@@ -14,9 +14,9 @@ To draw, you need something to draw onto. The base interactive component in Spla
 
 | <div style="width:120px">**Procedure**</div> | **Required Arguments** | **Description** |
 |-------------|------------------------|----------------|
-| [open_window](https://splashkit.io/api/windows/#open-window) | the title, width, and height of the window | Opens a window for you to draw to. |
-| [clear_screen](https://splashkit.io/api/graphics/#clear-screen) | a color | Clears everything on the current window, making it the indicated color. |
-| [delay](https://splashkit.io/api/utilities/#delay) | an integer | Delays for the specified number of milliseconds. |
+| [open_window](https://splashkit.programmers.guide/api/windows/#open-window) | the title, width, and height of the window | Opens a window for you to draw to. |
+| [clear_screen](https://splashkit.programmers.guide/api/graphics/#clear-screen) | a color | Clears everything on the current window, making it the indicated color. |
+| [delay](https://splashkit.programmers.guide/api/utilities/#delay) | an integer | Delays for the specified number of milliseconds. |
 
 These procedures have the following signatures:
 
@@ -82,7 +82,7 @@ It then waits for a command to display that surface to the user. With SplashKit,
 
 | <div style="width:70px">**Procedure**</div> | **Required Arguments** | **Description** |
 |-----------|------------------------|----------------|
-| [refresh_screen](https://splashkit.io/api/graphics/#refresh-screen) | none | Present what has been drawn to the user. |
+| [refresh_screen](https://splashkit.programmers.guide/api/graphics/#refresh-screen) | none | Present what has been drawn to the user. |
 
 ```c++
 void refresh_screen();
@@ -97,11 +97,11 @@ These procedures typically require arguments that specify where the shape appear
 
 | <div style="width:70px">**Procedure**</div> | **Required Arguments** | **Description** |
 |-----------|------------------------|----------------|
-| [fill_circle](https://splashkit.io/api/graphics/#fill-circle), [draw_circle](https://splashkit.io/api/graphics/#draw-circle) | A color and three numeric values for the location (x and y) and radius of the circle. | Draws a filled or hollow circle to the screen. |
-| [fill_rectangle](https://splashkit.io/api/graphics/#fill-rectangle), [draw_rectangle](https://splashkit.io/api/graphics/#draw-rectangle) | A color and four numeric values for the location (x and y), width, and height of the rectangle | Draws a filled or hollow rectangle to the screen. |
-| [fill_ellipse](https://splashkit.io/api/graphics/#fill-ellipse), [draw_ellipse](https://splashkit.io/api/graphics/#draw-ellipse) | A color and four numeric values for the location (x and y), width, and height of the ellipse | Draws a filled or hollow ellipse to the screen. |
-| [fill_triangle](https://splashkit.io/api/graphics/#fill-triangle), [draw_triangle](https://splashkit.io/api/graphics/#draw-triangle) | A color and six numeric values for the location (x and y) of each point of the triangle. | Draws a filled or hollow triangle to the screen. |
-|[draw_line](https://splashkit.io/api/graphics/#draw-line) | A color and four numeric values for the location (x and y) of the start and end of the line. | Draws a line from one point to another. |
+| [fill_circle](https://splashkit.programmers.guide/api/graphics/#fill-circle), [draw_circle](https://splashkit.programmers.guide/api/graphics/#draw-circle) | A color and three numeric values for the location (x and y) and radius of the circle. | Draws a filled or hollow circle to the screen. |
+| [fill_rectangle](https://splashkit.programmers.guide/api/graphics/#fill-rectangle), [draw_rectangle](https://splashkit.programmers.guide/api/graphics/#draw-rectangle) | A color and four numeric values for the location (x and y), width, and height of the rectangle | Draws a filled or hollow rectangle to the screen. |
+| [fill_ellipse](https://splashkit.programmers.guide/api/graphics/#fill-ellipse), [draw_ellipse](https://splashkit.programmers.guide/api/graphics/#draw-ellipse) | A color and four numeric values for the location (x and y), width, and height of the ellipse | Draws a filled or hollow ellipse to the screen. |
+| [fill_triangle](https://splashkit.programmers.guide/api/graphics/#fill-triangle), [draw_triangle](https://splashkit.programmers.guide/api/graphics/#draw-triangle) | A color and six numeric values for the location (x and y) of each point of the triangle. | Draws a filled or hollow triangle to the screen. |
+|[draw_line](https://splashkit.programmers.guide/api/graphics/#draw-line) | A color and four numeric values for the location (x and y) of the start and end of the line. | Draws a line from one point to another. |
 
 These procedures have the following signatures:
 
@@ -149,7 +149,7 @@ If you are ever unsure of what a procedure requires, you should be able to get V
 
 ### Color Values
 
-The color type is defined within SplashKit, and will be needed for many of the drawing operations. When you need a color, use one of the many values defined in the library. These are documented on the colors page, starting with [COLOR_ALICE_BLUE](https://splashkit.io/api/color/#color-alice-blue). However, it is easy to find these with autocomplete. Type `COLOR_` then you can scroll through the options in VS Code.
+The color type is defined within SplashKit, and will be needed for many of the drawing operations. When you need a color, use one of the many values defined in the library. These are documented on the colors page, starting with [COLOR_ALICE_BLUE](https://splashkit.programmers.guide/api/color/#color-alice-blue). However, it is easy to find these with autocomplete. Type `COLOR_` then you can scroll through the options in VS Code.
 
 ## Working with Resources
 
@@ -161,8 +161,8 @@ SplashKit organises these files in a **Resources** folder containing sub-folders
 
 | <div style="width:100px">**Procedure**</div> | **Required Arguments** |**Description** |
 |-----------|------------------------|----------------|
-| [load_bitmap](https://splashkit.io/api/graphics/#load-bitmap) | the name of the bitmap and its filename | This loads the image (bitmap) into your program. You can use the name to access this bitmap in other procedure calls. The filename can be the full path to a file, or the filename of a file in the **Resources/images** folder.  |
-| [draw_bitmap](https://splashkit.io/api/graphics/#draw-bitmap-named) | the image name, and two numbers for the location to draw it to | This draws the image you loaded with the given name, at the coordinates you provided (x and y). The coordinates indicate the top left corner of the bitmap when it is drawn. |
+| [load_bitmap](https://splashkit.programmers.guide/api/graphics/#load-bitmap) | the name of the bitmap and its filename | This loads the image (bitmap) into your program. You can use the name to access this bitmap in other procedure calls. The filename can be the full path to a file, or the filename of a file in the **Resources/images** folder.  |
+| [draw_bitmap](https://splashkit.programmers.guide/api/graphics/#draw-bitmap-named) | the image name, and two numbers for the location to draw it to | This draws the image you loaded with the given name, at the coordinates you provided (x and y). The coordinates indicate the top left corner of the bitmap when it is drawn. |
 
 These procedures have the following signatures:
 
@@ -204,9 +204,9 @@ You might want to be able to draw text to the screen to display messages to the 
 
 | <div style="width:100px">**Procedure**</div> | **Required Arguments** |**Description** |
 |-----------|------------------------|----------------|
-| [load_font](https://splashkit.io/api/graphics/#load-font) | the name of the font and its filename | This loads the font into your program. You can use the name to access this font in other procedure calls. The filename can be the full path to a file, or the filename of a file in the **Resources/fonts** folder. |
-| [draw_text](https://splashkit.io/api/graphics/#draw-text-no-font-no-size) | some text, a color, x, and y | This draws the provided text in the indicated color at the given coordinates (x and y). The coordinates indicate the top left of the text. This will draw using the built-in font. |
-| [draw_text](https://splashkit.io/api/graphics/#draw-text-font-as-string) | some text, a color, a loaded font's name, a font size (int), x, and y | This draws the provided text in the indicated color, with the named font, at the indicated size. The coordinates (x and y) will be the top left of the text. |
+| [load_font](https://splashkit.programmers.guide/api/graphics/#load-font) | the name of the font and its filename | This loads the font into your program. You can use the name to access this font in other procedure calls. The filename can be the full path to a file, or the filename of a file in the **Resources/fonts** folder. |
+| [draw_text](https://splashkit.programmers.guide/api/graphics/#draw-text-no-font-no-size) | some text, a color, x, and y | This draws the provided text in the indicated color at the given coordinates (x and y). The coordinates indicate the top left of the text. This will draw using the built-in font. |
+| [draw_text](https://splashkit.programmers.guide/api/graphics/#draw-text-font-as-string) | some text, a color, a loaded font's name, a font size (int), x, and y | This draws the provided text in the indicated color, with the named font, at the indicated size. The coordinates (x and y) will be the top left of the text. |
 
 These procedures have the following signatures:
 

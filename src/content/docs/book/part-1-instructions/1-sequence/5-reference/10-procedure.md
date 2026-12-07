@@ -22,7 +22,7 @@ By doing this, you are really just applying another layer of abstraction, enabli
 You are also saving yourself time, avoiding having to write everything in your program from scratch.
 
 Every programming language comes with a **standard library**, containing procedures written by the language developers to perform common tasks such as writing to and reading from the terminal.
-For other tasks, you can find libraries written by other programmers. For example, we are using the [SplashKit](https://splashkit.io) library so that we can focus on transferrable programming skills.
+For other tasks, you can find libraries written by other programmers. For example, we are using the [SplashKit](https://splashkit.programmers.guide) library so that we can focus on transferrable programming skills.
 
 :::tip[Using other web resources on C/C++]
 We are focusing on transferrable programming skills, so we are not always using standard C/C++ code. For example, elsewhere you will see C/C++ code using things like `cout` or `printf` to output values to the terminal. These are from the C/C++ standard library. Although they are similar to `write` and `write_line`, we're sticking with the SplashKit procedures `write` and `write_line` as they are more similar to the procedures you will use for outputting to the terminal in other languages.

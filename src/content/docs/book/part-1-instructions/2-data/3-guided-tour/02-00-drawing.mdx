@@ -205,7 +205,7 @@ Using a constant in this way makes sure that things are consistent throughout th
 
 ## Rotating an image
 
-SplashKit provides drawing options that let you alter how a bitmap is drawn. Let's use this now to allow the user to rotate the second image we drew. For this we will need to use the SplashKit [option rotate bitmap](https://splashkit.io/api/graphics/#option-rotate-bmp) function. It will return us drawing options we can pass into `draw_bitmap`. This function has the following signature:
+SplashKit provides drawing options that let you alter how a bitmap is drawn. Let's use this now to allow the user to rotate the second image we drew. For this we will need to use the SplashKit [option rotate bitmap](https://splashkit.programmers.guide/api/graphics/#option-rotate-bmp) function. It will return us drawing options we can pass into `draw_bitmap`. This function has the following signature:
 
     ```c++
     drawing_options option_rotate_bmp(double angle);
@@ -260,7 +260,7 @@ SplashKit provides drawing options that let you alter how a bitmap is drawn. Let
 
 ## Scaling an image
 
-SplashKit also provides an [option scale bitmap](https://splashkit.io/api/graphics/#option-scale-bmp) function that lets you scale the x and y size of the image being drawn. This function is passed two values indicating the amount to scale the x and y dimensions. If you pass these both 1.0 the image is drawn at the same size. If you pass in 0.5 for both then the image will be half the size. Here is the signature of this function:
+SplashKit also provides an [option scale bitmap](https://splashkit.programmers.guide/api/graphics/#option-scale-bmp) function that lets you scale the x and y size of the image being drawn. This function is passed two values indicating the amount to scale the x and y dimensions. If you pass these both 1.0 the image is drawn at the same size. If you pass in 0.5 for both then the image will be half the size. Here is the signature of this function:
 
 ```c++
 drawing_options option_scale_bmp(double scale_x, double scale_y)
@@ -273,7 +273,7 @@ drawing_options option_scale_bmp(double scale_x, double scale_y)
 
 ## Scale and Rotate Challenge
 
-If you want a challenge, try rotating and scaling a third image. You will need to have a look at the different versions of the [option scale bitmap](https://splashkit.io/api/graphics/#option-scale-bmp) and [option rotate bitmap](https://splashkit.io/api/graphics/#option-rotate-bmp) functions. You should be able to chain these function calls together to achieve both effects.
+If you want a challenge, try rotating and scaling a third image. You will need to have a look at the different versions of the [option scale bitmap](https://splashkit.programmers.guide/api/graphics/#option-scale-bmp) and [option rotate bitmap](https://splashkit.programmers.guide/api/graphics/#option-rotate-bmp) functions. You should be able to chain these function calls together to achieve both effects.
 
 :::note[This is a challenge]
 You should be able to see if this worked as you will be able to see the image rotated and scaled. If you get stuck, feel free to skip this and come back later.

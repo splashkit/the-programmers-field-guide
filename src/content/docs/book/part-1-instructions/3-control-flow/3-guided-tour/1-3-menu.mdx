@@ -142,7 +142,7 @@ Compile and run the program and make sure that you can repeat the menu actions.
 
 Now try entering something *other* than a number. Something like "one", or "sdfklj". The program will crash. Why? Because we attempted to convert something into a number when it doesn't make sense to do so. When the library cannot do this, it raises an error that causes the program to crash.
 
-We can avoid this if we test the string before we try to convert it to a number. SplashKit provides an [is_integer](https://splashkit.io/api/utilities/#is-integer) function that will test if the string you pass it is an integer. There is also an [is_double](https://splashkit.io/api/utilities/#is-double) for testing if the values are valid doubles.
+We can avoid this if we test the string before we try to convert it to a number. SplashKit provides an [is_integer](https://splashkit.programmers.guide/api/utilities/#is-integer) function that will test if the string you pass it is an integer. There is also an [is_double](https://splashkit.programmers.guide/api/utilities/#is-double) for testing if the values are valid doubles.
 
 Have a think about how you could validate the user input. Will this be a branch or a loop?
 

@@ -27,7 +27,7 @@ We have several options for drawing the light. We could draw this using abstract
 - *knowing* which image it should be using.
 - *knowing* where it is on the screen - knowing its `X` and `Y` coordinates.
 
-To know which image, we can use SplashKit's [LoadBitmap](https://splashkit.io/api/graphics/#load-bitmap) and [BitmapNamed](https://splashkit.io/api/graphics/#bitmap-named) functions. We can make this work smoothly by adding the following responsibility to the Light:
+To know which image, we can use SplashKit's [LoadBitmap](https://splashkit.programmers.guide/api/graphics/#load-bitmap) and [BitmapNamed](https://splashkit.programmers.guide/api/graphics/#bitmap-named) functions. We can make this work smoothly by adding the following responsibility to the Light:
 
 - *knowing* the name of the bitmap it should currently use. 
 
@@ -69,7 +69,7 @@ When you code this up, each of these responsibilities should be relatively simpl
 - `IsOn`, `X` and `Y` properties will provide access to their respective fields.
 - `BitmapName` can use an if statement and return "on" or "off" based on the lights state.
 - The `Image` property can just return the `BitmapNamed(BitmapName)`. Using the SplashKit method along with the `BitmapName` property to return either the "on" or "off" bitmap.
-- For `IsUnderMouse` we can use [Bitmap Point Collision](https://splashkit.io/api/physics/#bitmap-point-collision) method. This exists on SplashKit [Bitmap](https://splashkit.io/api/types/#bitmap) objects, and we could call it using `Image.PointCollision(X, Y, SplashKit.MouseX(), SplashKit.MouseY());`. This would use the `Image` property, and the location of the Light to determine if it is under the mouse.
+- For `IsUnderMouse` we can use [Bitmap Point Collision](https://splashkit.programmers.guide/api/physics/#bitmap-point-collision) method. This exists on SplashKit [Bitmap](https://splashkit.programmers.guide/api/types/#bitmap) objects, and we could call it using `Image.PointCollision(X, Y, SplashKit.MouseX(), SplashKit.MouseY());`. This would use the `Image` property, and the location of the Light to determine if it is under the mouse.
 - The constructor can set the fields.
 - `Draw` can call `Image.Draw(X, Y);`
 - Lastly, `TogglePower` can toggle `_isOn`. You don't need an if statement for this as you can use `_isOn = !_isOn;`. Think through this, and you will see how it can be used to toggle a boolean variable.

@@ -184,7 +184,7 @@ If you choose not to use the automated set up above, or are experiencing issues 
 
 ### 1. Install the SplashKit SDK
 
-[SplashKit](https://splashkit.io) is a beginner's all-purpose software toolkit that will allow you to create fun and exciting programs more easily, especially for Graphical User Interface (GUI) programs.
+[SplashKit](https://splashkit.programmers.guide) is a beginner's all-purpose software toolkit that will allow you to create fun and exciting programs more easily, especially for Graphical User Interface (GUI) programs.
 
 Copy and paste the following command into your Terminal window to download and run the SplashKit installer:
 
@@ -193,7 +193,7 @@ bash <(curl -s https://raw.githubusercontent.com/splashkit/skm/master/install-sc
 ```
 
 :::tip[Troubleshooting tip:]
-If you have issues installing the SplashKit SDK, go to [this troubleshooting page](https://splashkit.io/troubleshoot/linux/issue-1-bash-curl-not-working/) on the SplashKit website for an alternative installation process.
+If you have issues installing the SplashKit SDK, go to [this troubleshooting page](https://splashkit.programmers.guide/troubleshoot/linux/issue-1-bash-curl-not-working/) on the SplashKit website for an alternative installation process.
 :::
 
 Close and reopen the Terminal, then run the command below to build SplashKit on the Pi:
